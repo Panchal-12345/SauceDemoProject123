@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="4" parallel="tests"  name="Test1">
+    <classes>
+      <class name="com.SauceDemoProject.CheckoutTest"/>
+    </classes>  
+  </test>
+  <test thread-count="4" parallel="tests"  name="Test2">
+    <classes>
+      <class name="com.SauceDemoProject.AddProductToCartTest"/>
+    </classes>  
+  </test> 
+  <test thread-count="4" parallel="tests"  name="Test3"> 
+    <classes>
+      <class name="com.SauceDemoProject.SortProductBy_A_ZTest"/>
+    </classes>  
+  </test>
+  <test thread-count="4" parallel="tests"  name="Test4">  
+    <classes>
+      <class name="com.SauceDemoProject.RemoveProductFromCartTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
