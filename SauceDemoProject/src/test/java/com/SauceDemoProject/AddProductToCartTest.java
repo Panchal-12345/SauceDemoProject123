@@ -79,6 +79,8 @@ public class AddProductToCartTest extends BaseClass{
 				catch(NoSuchElementException e) {
 					System.out.println("Product is not displayed in the cart");
 				}
+
+		        // updated code
 	
 	}
 }
